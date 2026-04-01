@@ -4,8 +4,8 @@ SciFilteri moto:
 "Filter the noise. Trust the science."
 
 Meeskond 3:
-Kati Põld
-Risto Ridal
-Riho Nelk
-Daniel Malkov
-Andre Priks
+Kati Põld,
+Risto Ridal,
+Riho Nelk,
+Daniel Malkov,
+Andre Priks.
