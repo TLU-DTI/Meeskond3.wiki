@@ -1,10 +1,18 @@
 # Projekti kokkuvõttev analüüs
 
-Projekti jooksul õnnestus läbida kõik peamised tarkvaraarenduse etapid alates nõuete kogumisest ja stakeholder-intervjuudest kuni prototüübi arendamise ja dokumenteerimiseni. Töö toimus koostöös kliendiga ning arendusotsuseid tehti nii kliendi ootuste kui ka intervjuudest saadud tagasiside põhjal.
+Praktikaperioodi jooksul tegeles meie meeskond SciFilter süsteemi edasiarendamisega, lähtudes nii kliendi soovidest kui ka sidusrühmade intervjuudest kogutud tagasisidest. Projekti alguses töötasime läbi intervjuude transkriptid ja kogutud ettepanekud, et mõista kasutajate peamisi probleeme ning otsustada, millised funktsionaalsused on võimalik projekti piiratud aja jooksul realiseerida. Samuti analüüsisime kliendi ootusi ning koostasime prioriteetse nimekirja arendustöödest.
 
-Üldiselt toimis meeskonnatöö hästi, kuid palju oli puudumisi haiguste, töö vms tõttu. Arenduse käigus ilmnes siiski, et mõned ülesanded osutusid ajamahukamaks kui algselt hinnatud, mistõttu tuli prioriteete jooksvalt ümber hinnata.
+Intervjuude ja kliendi tagasiside põhjal selgus, et üheks suurimaks probleemiks oli publikatsioonide andmete käsitsi sisestamise ajamahukus. Selle lahendamiseks arendasime metadata otsingu funktsionaalsuse, mis võimaldab kasutajal sisestada publikatsiooni pealkirja ja saada automaatselt sobivaid soovitusi ning sisestades korrektse DOI on võimalik leida kohe õige publikatsioon. Valitud publikatsiooni korral täidetakse peamised väljad automaatselt, mis vähendab oluliselt käsitsi tehtavat tööd ja parandab kasutusmugavust.
 
-Järgmisel korral pööraksime rohkem tähelepanu töömahu hindamisele ning jätaksime rohkem aega testimiseks ja dokumentatsiooni lõplikuks viimistlemiseks. Samuti oleks kasulik määratleda mõned tehnilised otsused ja prioriteedid veelgi varem, et vähendada hilisemaid muudatusi.
+Lisaks täiustasime olemasolevat failide üleslaadimise töövoogu. Kuna suuremate andmemahtude sisestamine käsitsi ei ole praktiline, töötasime välja Exceli põhja, mille abil saavad kasutajad oma andmeid ette valmistada ning süsteemi üles laadida. Selle eesmärk oli muuta bulk upload funktsionaalsuse kasutamine lihtsamaks ja vähendada võimalikke vormindusvigu.
+
+Olulise arendusvaldkonnana keskendusime ka kasutajakogemuse parandamisele. Muutsime süsteemi juhised selgemaks, lisasime täiendavaid selgitusi publikatsioonide kvaliteedi hindamise kohta ning parandasime kasutajaliidese elemente, et süsteemi kasutamine oleks arusaadavam ka uutele kasutajatele. Samuti lisasime JUFO tasemete selgitused ja viited ametlikele allikatele, et kasutajad mõistaksid paremini, kuidas kvaliteeditasemed kujunevad ja mida need tähendavad.
+
+Tehnilise arenduse poolelt realiseerisime kasutajate registreerimise ja sisselogimise funktsionaalsuse ning tugevdasime autentimise turvalisust. Samuti integreerisime süsteemi kliendi poolt antud referentsandmebaasiga, mille põhjal kuvatakse automaatselt publikatsioonide kvaliteeditasemed. Arenduse käigus ilmnes, et osa vajalikust metadata infost ei olnud referentsandmebaasis olemas, mistõttu kasutasime Crossrefi teenust puuduvate andmete täiendamiseks.
+
+Kõiki esialgseid ideid ei olnud võimalik realiseerida. Näiteks jäi projektide püsiv salvestamine tulevikuarenduseks, kuna kasutatav majutuskeskkond seadis piiranguid andmebaasi kasutamisele. Samuti otsustasime mitte realiseerida AI-põhist publikatsioonide kokkuvõtete genereerimist, kuna selle kasutamine eeldaks täiendavaid kolmanda osapoole teenuseid ja kulusid. Need lahendused dokumenteeriti võimalike tulevikuarendustena.
+
+Praktikaperioodi lõpus koondasime tehtud töö tulemused projekti dokumentatsiooni, kirjeldasime realiseeritud lahendusi ning edastasime kliendile prototüübi koos tagasiside küsimustikuga. Projekti käigus saime väärtusliku kogemuse nõuete analüüsimisest, kasutajate vajaduste kaardistamisest, meeskonnatööst ning tarkvaralahenduse arendamisest vastavalt kliendi ootustele ja projekti piirangutele.
 
 ## Peamised positiivselt mõjutanud tegurid
 
