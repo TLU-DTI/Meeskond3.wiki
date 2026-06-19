@@ -16,17 +16,18 @@ Praktikaperioodi lõpus koondasime tehtud töö tulemused projekti dokumentatsio
 
 ## Peamised positiivselt mõjutanud tegurid
 
-### 1. Meeskonnatöö
-
-
-### 2. Kliendi aktiivne kaasatus
+### 1. Kliendi aktiivne kaasatus
 
 Kliendiga suhtlemise kogemus oli positiivne. Klient oli alati meie jaoks olemas kui tarvis, kuid pigem andis meile vabad käed ja soovis, et me kasutaks intervjueeritavate tagasisidet, et viia ellu arendamisel päris kasutajate soovitusi.
 Klient osales projekti jooksul aktiivselt- see aitas vältida olukorda, kus arendus liiguks kliendi ootustest erinevas suunas. Samuti tuletas ta meile viimasel kohtumisel meelde, et tegemist on siiski projektiga, mille põhieesmärk on ikkagi see, et me õpiksime ja areneksime, mitte et looksime lõpp-produkti.
 
-### 3. Stakeholder-intervjuud ja kasutajate tagasiside
+### 2. Stakeholder-intervjuud ja kasutajate tagasiside
 
 Intervjuud andsid väärtuslikku infot kasutajate vajaduste ja probleemkohtade kohta. Tänu sellele oli võimalik teha teadlikumaid arendusotsuseid ning keskenduda funktsionaalsustele, mis pakuvad kasutajatele kõige rohkem väärtust. Samuti saime ka infot, mida algselt klient oleks soovinud ellu viia arenduses, kuid intervjueeritavad ei näinud sellel hetkel vajadust, näiteks rolli-põhine sisselogimine.
+
+### 3. Reaalsete andmeallikate integreerimine
+
+Projekti käigus õnnestus edukalt integreerida süsteem mitme välise andmeallikaga, sealhulgas kliendi referentsandmebaasi ja Crossrefi teenusega. See võimaldas automatiseerida publikatsioonide metadata kogumist ning kvaliteeditasemete määramist. Reaalsete andmeallikate kasutamine muutis prototüübi funktsionaalsemaks ja aitas luua lahenduse, mis vastab paremini tegelikele kasutusstsenaariumidele.
 
 ## Peamised negatiivselt mõjutanud tegurid
 
